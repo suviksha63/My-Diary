@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MyDiary (Super Simple Console Diary)
 
 A tiny Python console app to jot down your daily notes quickly.
@@ -32,3 +33,7 @@ Enter choice (1-3): 2
 - Python file handling (read/write)
 - Simple menus & loops
 - Working with dates and paths
+=======
+# My-Diary
+MyDiary is a beginner-friendly Python project where users can write and store daily diary entries with auto-generated timestamps. The app also allows viewing all past entries, demonstrating Python basics like file handling, loops, and datetime.
+>>>>>>> f2cd14378ad2d0f4be85e8719080e627a5b96b8c
